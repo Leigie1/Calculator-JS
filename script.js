@@ -75,20 +75,20 @@ class Calculator {
   }
 }
 
-// Selection using getElementById
+
 const previousOperandTextElement = document.getElementById('previous-operand')
 const currentOperandTextElement  = document.getElementById('current-operand')
 const equalsButton               = document.getElementById('equals-btn')
 const deleteButton               = document.getElementById('delete-btn')
 const allClearButton             = document.getElementById('all-clear-btn')
 
-// Selection using getElementsByClassName
+
 const numberButtons    = document.getElementsByClassName('number-btn')
 const operationButtons = document.getElementsByClassName('operation-btn')
 
 const calculator = new Calculator(previousOperandTextElement, currentOperandTextElement)
 
-// Convert HTMLCollection to Array to use forEach
+
 Array.from(numberButtons).forEach(button => {
   button.addEventListener('click', () => {
     calculator.appendNumber(button.innerText)
